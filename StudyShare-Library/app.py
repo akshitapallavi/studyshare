@@ -25,7 +25,7 @@ IMAGE_EXTENSIONS = {'jpg','jpeg','png','gif','webp','bmp'}
 TEXT_EXTENSIONS = {'txt','csv','py','java','c','cpp','js','html','css','json','xml','sql','md','tex','rtf'}
 PREVIEW_LIMIT = 1_000_000
 
-app = Flask(__name__,template-folder='studyshare-library/templates')
+app = Flask(__name__,template-folder='templates')
 app.config.update(
     SECRET_KEY=os.environ.get('STUDYSHARE_SECRET', 'change-this-secret-before-deployment'),
     MAX_CONTENT_LENGTH=25 * 1024 * 1024,
